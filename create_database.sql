@@ -290,7 +290,7 @@ GO
 ============================ */
 DELETE FROM reg.Usuario;
 SET IDENTITY_INSERT reg.Usuario ON;
--- NOTA: PasswordHash de ejemplo (SHA-256 de " ")
+-- NOTA: PasswordHash de ejemplo (SHA-256 de "TempPassword123!")
 INSERT INTO reg.Usuario (UsuarioId, Nombre, Correo, PasswordHash, Rol, Activo, CreadoUtc)
 VALUES
 (1, N'Admin General', N'admin@demo.com', 
